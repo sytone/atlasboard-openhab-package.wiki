@@ -4,11 +4,11 @@ Welcome to the atlasboard-openhab-package wiki!
 Create jobs and widgets for openhab that work in atlasboard on any device. 
 
 # Installation
-[[Install as a user]]
-[[Install as a developer]]
+* [[Install as a user]]
+* [[Install as a developer]]
 
 # Usage
-[[Configuring the Board]]
+* [[Configuring the Board]]
 
 # Widgets
-[[Configure the Image Stream]]
+* [[Configure the Image Stream]]
