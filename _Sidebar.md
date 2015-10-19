@@ -1,4 +1,4 @@
 **Installation**
 ***
-[[Install as a user]]
-[[Install as a developer]]
+* [[Install as a user]]
+* [[Install as a developer]]
